@@ -24,12 +24,8 @@
 ---
 
 ## 📌 Featured Projects
-🔹 [Car MPG Prediction and Recommendation App](https://github.com/emoulgen2163/CarMPGPredictionApp) – An Android application that predicts a car's fuel efficiency (MPG — Miles Per Gallon) using an on-device TensorFlow Lite machine learning model. After predicting, the app recommends real-world cars that match the predicted efficiency profile and lets you explore detailed specs and photos for each one.  
-🔹 [Contacts App](https://github.com/emoulgen2163/ContactsApp) – Contact manager app with Room, MVVM, Hilt, LiveData  
-🔹 [Job Application Tracker App](https://github.com/emoulgen2163/JobApplicationTrackerApp) – Job Application Tracker is an Android application that helps users track their job applications in one place.
-Users can add, edit, delete, and filter job applications based on their current status. CRUD operations with Room database. 
-🔹 [Note Taking App](https://github.com/emoulgen2163/NoteTakingApp) – CRUD note app with Room, MVVM, and Fragments  
-🔹 [Simple Calculator App](https://github.com/emoulgen2163/calculator-app) – Calculator app with LiveData and Rhino engine  
+🔹 [SkyCast](https://github.com/emoulgen2163/SkyCast) – Weather app built with Jetpack Compose: city search, current, hourly and 7-day forecast, favorite cities, and offline mode with cached forecasts. Retrofit, Room, Hilt, Coroutines/Flow, type-safe navigation and unit tests.  
+🔹 [BookIt](https://github.com/emoulgen2163/BookIt) – Appointment booking MVP for a small business, built with Jetpack Compose: pick a service, a day and a free time slot, then manage your bookings. Room, DataStore, Hilt, Flow, light/dark theme and unit-tested booking rules.  
 
 ---
 
