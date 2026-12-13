@@ -2,23 +2,25 @@
 
 🎓 Computer Science Graduate – University of Greenwich  
 📱 Software Developer – Specialized in **Android & Kotlin**  
-🌍 Currently based in the UK, open to full-time and collaboration opportunities  
+🌍 Currently based in the UK, open to full-time roles and freelance projects  
 
 ---
 
 ## 🚀 About Me
 - Passionate about building **user-friendly mobile applications**  
-- Skilled in **Android development (Kotlin, MVVM, Hilt, Room, LiveData)**  
-- Experienced with **Firebase integration** and **REST APIs**  
+- Skilled in **Android development (Kotlin, Jetpack Compose, MVVM, Hilt, Room, Coroutines & Flow)**  
+- Experienced with **REST APIs (Retrofit)** and **Firebase integration**  
+- Writes **unit tests** for business logic and keeps code in clear data / domain / presentation layers  
 - Always eager to learn new technologies and contribute to impactful projects  
 
 ---
 
 ## 🛠️ Tech Stack
 - **Languages:** Kotlin
-- **Frameworks & Tools:** Android Studio, MVVM, Hilt, Room, LiveData  
-- **Databases & Cloud:** Firebase Firestore, SQLite  
-- **Other Tools:** Git, GitHub, REST APIs, Agile  
+- **Android:** Jetpack Compose, Material 3, MVVM, Hilt, Navigation Compose, Coroutines & Flow, LiveData  
+- **Data & Networking:** Room, DataStore, Retrofit, REST APIs, Firebase Firestore, SQLite  
+- **Testing:** JUnit, kotlinx-coroutines-test  
+- **Other Tools:** Android Studio, Git, GitHub, Agile  
 - **Design:** UI/UX basics, Material Design  
 
 ---
